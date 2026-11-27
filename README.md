@@ -65,7 +65,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 ollama pull gemma:2b
 
 # 4. Download the app
-curl -O https://raw.githubusercontent.com/vikrant-project/gemma-open-source/main/app.py
+curl -O https://raw.githubusercontent.com/dreamagent-xyz/gemma-open-source/main/app.py
 
 # 5. Install Python dependencies
 pip3 install flask flask-cors requests
@@ -92,7 +92,7 @@ python3 app.py
 ollama pull gemma:2b
 
 # 4. Download app.py
-# Save from: https://raw.githubusercontent.com/vikrant-project/gemma-open-source/main/app.py
+# Save from: https://raw.githubusercontent.com/dreamagent-xyz/gemma-open-source/main/app.py
 
 # 5. Install Python dependencies
 pip install flask flask-cors requests
@@ -121,7 +121,7 @@ ollama serve &
 ollama pull gemma:2b
 
 # 5. Download the app
-curl -O https://raw.githubusercontent.com/vikrant-project/gemma-open-source/main/app.py
+curl -O https://raw.githubusercontent.com/dreamagent-xyz/gemma-open-source/main/app.py
 
 # 6. Install Python dependencies
 pip3 install flask flask-cors requests
